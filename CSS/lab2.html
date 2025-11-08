@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS2_lab_TWO</title>
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+      }
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: #f5f5f5;
+        text-align: center;
+      }
+
+      .login-box {
+        width: 350px;
+        background-color: #ffffff;
+        border: 1px solid #cccccc;
+        padding: 20px;
+        margin: 60px auto;
+      }
+
+      .facebook {
+        background-color: #3b5998;
+        color: white;
+        border: none;
+        padding: 8px 15px;
+        margin: 5px;
+        cursor: pointer;
+      }
+
+      .twitter {
+        background-color: #1da1f2;
+        color: white;
+        border: none;
+        padding: 8px 15px;
+        margin: 5px;
+        cursor: pointer;
+      }
+
+      #or {
+        width: 25px;
+        height: 25px;
+        border-radius: 50%;
+        margin: 10px auto;
+        font-weight: bold;
+        background-color: #777777;
+        color: #ffffff;
+        text-align: center;
+        line-height: 25px;
+      }
+
+      .input-box {
+        width: 90%;
+        padding: 8px;
+        margin-bottom: 10px;
+        border: 1px solid #cccccc;
+      }
+
+      .options {
+        width: 90%;
+        margin: 10px auto;
+        font-size: 12px;
+        color: #555555;
+        text-align: left;
+      }
+
+      .forgot {
+        float: right;
+        color: #6666cc;
+      }
+
+      .login-btn {
+        width: 95%;
+        background-color: #3b5998;
+        color: white;
+        border: none;
+        padding: 8px;
+        margin: 5px;
+        cursor: pointer;
+      }
+
+      .signup {
+        margin-top: 10px;
+        font-size: 12px;
+      }
+
+      .signup a {
+        color: #1da1f2;
+        text-decoration: none;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="login-box">
+      <div>
+        <button class="facebook">Login to Facebook</button>
+
+        <button class="twitter">Login to Twitter</button>
+      </div>
+
+      <div id="or">Or</div>
+
+      <form>
+        <input
+          type="text"
+          name="username"
+          placeholder="Username"
+          class="input-box"
+        />
+
+        <br />
+
+        <input
+          type="password"
+          name="password"
+          placeholder="********"
+          class="input-box"
+        />
+
+        <br />
+
+        <div class="options">
+          <label
+            ><input type="checkbox" name="remember" /> Keep me signed in</label
+          >
+
+          <a href="#" class="forgot">Forgot Your Password?</a>
+        </div>
+
+        <input type="submit" value="Login" class="login-btn" />
+
+        <p class="signup">Not a member ? <a href="#">Sign up now!</a></p>
+      </form>
+    </div>
+  </body>
+</html>

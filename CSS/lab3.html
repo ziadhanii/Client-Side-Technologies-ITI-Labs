@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <head>
+      <title>CSS2_lab_Three</title>
+      <style>
+        * {
+          padding: 0;
+          margin: 0;
+        }
+
+        body {
+          margin: 40px;
+        }
+
+        .container {
+          width: 80%;
+          margin: 0 auto;
+        }
+
+        .card {
+          border: 1px solid #9d9c9c;
+          padding: 15px;
+          margin-bottom: 15px;
+        }
+
+        .img {
+          float: left;
+          width: 60px;
+          height: 60px;
+          margin-right: 15px;
+          border: #000000 1.5px solid;
+          border-radius: 50%;
+        }
+
+        .content {
+          float: left;
+          width: 70%;
+        }
+
+        .content h3 {
+          color: #0077aa;
+        }
+
+        .content p {
+          color: #555555;
+          margin-top: 4px;
+        }
+
+        .select-btn {
+          float: right;
+          background-color: #f2f2f2;
+          border: 1px solid #cccccc;
+          padding: 6px 12px;
+          font-size: 13px;
+          cursor: pointer;
+        }
+
+        .clear {
+          clear: both;
+        }
+      </style>
+    </head>
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="card">
+        <img src="yellow.png" alt="General forms" class="img" />
+
+        <div class="content">
+          <h3>General forms</h3>
+          <p>Build, design, and translate signup forms and response emails.</p>
+        </div>
+
+        <input type="button" value="Select" class="select-btn" />
+
+        <div class="clear"></div>
+      </div>
+
+      <div class="card">
+        <img src="blue.png" alt="Embedded forms" class="img" />
+
+        <div class="content">
+          <h3>Embedded forms</h3>
+          <p>
+            Generate HTML code to embed in your site or blog to collect sign up.
+          </p>
+        </div>
+
+        <input type="button" value="Select" class="select-btn" />
+
+        <div class="clear"></div>
+      </div>
+
+      <div class="card">
+        <img src="red.png" alt="Subscriber popup" class="img" />
+
+        <div class="content">
+          <h3>Subscriber popup</h3>
+          <p>Design a popup signup form that can be embedded on any site.</p>
+        </div>
+
+        <input type="button" value="Select" class="select-btn" />
+
+        <div class="clear"></div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pricing Table with Divs</title>
+
+    <style>
+      /* === General Styles === */
+      body {
+        background-color: #2b2b2d;
+        font-family: Arial, sans-serif;
+        color: #fff;
+      }
+
+      .pricing-table {
+        background-color: #444;
+        width: 90%;
+        margin: 40px auto;
+        padding: 10px;
+        border-radius: 10px;
+      }
+
+      .table-row {
+        width: 100%;
+        white-space: nowrap;
+        margin: 5px 0;
+      }
+
+      .table-cell {
+        display: inline-block;
+        background-color: #2b2b2d;
+        padding: 15px 10px;
+        margin: 2px;
+        width: 18%;
+        text-align: center;
+        vertical-align: middle;
+        border-radius: 5px;
+      }
+
+      .table-cell--first {
+        background-color: #3a3a3a;
+        font-weight: bold;
+      }
+
+      /* === Header === */
+      .plan-header {
+        color: #02b8e0;
+      }
+
+      .plan-title {
+        background-color: #02b8e0;
+        color: white;
+        font-weight: bold;
+        padding: 8px 0;
+        border-radius: 5px;
+      }
+
+      /* === Text Elements === */
+      .price {
+        font-size: 22px;
+        margin: 10px 0 5px;
+      }
+
+      .price-value {
+        font-size: 30px;
+        color: #02b8e0;
+        font-weight: bold;
+      }
+
+      .feature-highlight {
+        font-weight: bold;
+        color: #02b8e0;
+      }
+
+      .checkmark {
+        font-size: 30px;
+        color: #02b8e0;
+        font-weight: bold;
+      }
+
+      .crossmark {
+        font-size: 28px;
+        font-weight: bold;
+        color: #fff;
+      }
+
+      .btn-select {
+        background-color: #02b8e0;
+        color: white;
+        font-weight: bold;
+        padding: 8px 0;
+        border-radius: 5px;
+        margin-top: 10px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="pricing-table">
+      <!-- Header Row -->
+      <div class="table-row">
+        <div class="table-cell table-cell--first plan-header">
+          <h2>Choose</h2>
+          <h2>Your Plan</h2>
+        </div>
+
+        <div class="table-cell">
+          <div class="plan-title">Starter</div>
+          <p class="price">$<span class="price-value">10</span></p>
+          <p>per month</p>
+        </div>
+        <div class="table-cell">
+          <div class="plan-title">Basic</div>
+          <p class="price">$<span class="price-value">20</span></p>
+          <p>per month</p>
+        </div>
+        <div class="table-cell">
+          <div class="plan-title">Pro</div>
+          <p class="price">$<span class="price-value">30</span></p>
+          <p>per month</p>
+        </div>
+        <div class="table-cell">
+          <div class="plan-title">Ultimate</div>
+          <p class="price">$<span class="price-value">40</span></p>
+          <p>per month</p>
+        </div>
+      </div>
+
+      <!-- Feature Rows -->
+      <div class="table-row">
+        <div class="table-cell table-cell--first">Storage Space</div>
+        <div class="table-cell">
+          <span class="feature-highlight">10GB</span>
+        </div>
+        <div class="table-cell">
+          <span class="feature-highlight">50GB</span>
+        </div>
+        <div class="table-cell">
+          <span class="feature-highlight">100GB</span>
+        </div>
+        <div class="table-cell"><span class="feature-highlight">1TB</span></div>
+      </div>
+
+      <div class="table-row">
+        <div class="table-cell table-cell--first">Bandwidth</div>
+        <div class="table-cell">
+          <span class="feature-highlight">50GB</span>/mo
+        </div>
+        <div class="table-cell">
+          <span class="feature-highlight">100GB</span>/mo
+        </div>
+        <div class="table-cell">
+          <span class="feature-highlight">500GB</span>/mo
+        </div>
+        <div class="table-cell">
+          <span class="feature-highlight">Unlimited</span>
+        </div>
+      </div>
+
+      <div class="table-row">
+        <div class="table-cell table-cell--first">Email Accounts</div>
+        <div class="table-cell">1 Account</div>
+        <div class="table-cell">10 Accounts</div>
+        <div class="table-cell">25 Accounts</div>
+        <div class="table-cell">Unlimited</div>
+      </div>
+
+      <div class="table-row">
+        <div class="table-cell table-cell--first">Support</div>
+        <div class="table-cell"><span class="checkmark">&#10003;</span></div>
+        <div class="table-cell"><span class="checkmark">&#10003;</span></div>
+        <div class="table-cell"><span class="checkmark">&#10003;</span></div>
+        <div class="table-cell"><span class="checkmark">&#10003;</span></div>
+      </div>
+
+      <div class="table-row">
+        <div class="table-cell table-cell--first">Custom Domain</div>
+        <div class="table-cell"><span class="crossmark">✖</span></div>
+        <div class="table-cell"><span class="checkmark">&#10003;</span></div>
+        <div class="table-cell"><span class="checkmark">&#10003;</span></div>
+        <div class="table-cell"><span class="checkmark">&#10003;</span></div>
+      </div>
+
+      <!-- Footer Row -->
+      <div class="table-row">
+        <div class="table-cell table-cell--first"></div>
+        <div class="table-cell">
+          <p class="price">$<span class="price-value">10</span></p>
+          <p>per month</p>
+          <div class="btn-select">Sign In</div>
+        </div>
+        <div class="table-cell">
+          <p class="price">$<span class="price-value">20</span></p>
+          <p>per month</p>
+          <div class="btn-select">Sign In</div>
+        </div>
+        <div class="table-cell">
+          <p class="price">$<span class="price-value">30</span></p>
+          <p>per month</p>
+          <div class="btn-select">Sign In</div>
+        </div>
+        <div class="table-cell">
+          <p class="price">$<span class="price-value">40</span></p>
+          <p>per month</p>
+          <div class="btn-select">Sign In</div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
